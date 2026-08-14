@@ -8,7 +8,7 @@ Built with **Python, Pandas, and Claude**, this project demonstrates how AI agen
 
 ## Features
 
-* 🔎 **Natural-language shipment search**
+*  **Natural-language shipment search**
 
   * Ask questions such as:
 
@@ -70,7 +70,7 @@ This approach keeps the model grounded in the available shipment data.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology                 | Purpose                                  |
 | -------------------------- | ---------------------------------------- |
@@ -82,7 +82,7 @@ This approach keeps the model grounded in the available shipment data.
 
 ---
 
-## 🔧 Available Tools
+##  Available Tools
 
 ### `query_shipments()`
 
