@@ -1,0 +1,11 @@
+shipment_id,origin,destination,carrier,status,expected_delivery,actual_delivery
+SHP1001,Chicago,Dallas,SwiftHaul,Delivered,2026-07-01,2026-07-01
+SHP1002,Chicago,Atlanta,RoadRunner Freight,Delayed,2026-07-03,
+SHP1003,Newark,Miami,SwiftHaul,In Transit,2026-07-10,
+SHP1004,Dallas,Denver,BlueLine Logistics,Delayed,2026-07-02,
+SHP1005,Atlanta,Chicago,RoadRunner Freight,Delivered,2026-06-28,2026-06-27
+SHP1006,Denver,Seattle,BlueLine Logistics,In Transit,2026-07-12,
+SHP1007,Miami,Newark,SwiftHaul,Delayed,2026-07-04,
+SHP1008,Seattle,Chicago,RoadRunner Freight,Delivered,2026-06-30,2026-06-30
+SHP1009,Dallas,Atlanta,BlueLine Logistics,In Transit,2026-07-11,
+SHP1010,Chicago,Denver,SwiftHaul,Delayed,2026-07-05,
